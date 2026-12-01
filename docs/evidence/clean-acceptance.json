@@ -1,0 +1,126 @@
+{
+  "commands": [
+    {
+      "command": [
+        "make",
+        "test"
+      ],
+      "exit_code": 0,
+      "log": "tests.log"
+    },
+    {
+      "command": [
+        "make",
+        "smoke"
+      ],
+      "exit_code": 0,
+      "log": "smoke.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "agentops",
+        "compare-runs",
+        "<acceptance>/a/.work/evaluation/run-d812f4b77387",
+        "<acceptance>/b/.work/evaluation/run-e0e38b2af143"
+      ],
+      "exit_code": 0,
+      "log": "compare.log"
+    },
+    {
+      "command": [
+        "make",
+        "demo"
+      ],
+      "exit_code": 0,
+      "log": "demo.log"
+    }
+  ],
+  "comparison": {
+    "equal": true,
+    "equality": {
+      "catalog.json": true,
+      "configuration": true,
+      "dependencies": true,
+      "evaluation_cases": true,
+      "fixture_config": true,
+      "results.json": true,
+      "results_match_manifests": true,
+      "sales.csv": true,
+      "source": true
+    },
+    "results_sha256": [
+      "86d9b742a42eb750ff6edde1995feaa7b5f3b195d4a0777468de707be76f0dfe",
+      "86d9b742a42eb750ff6edde1995feaa7b5f3b195d4a0777468de707be76f0dfe"
+    ],
+    "run_ids": [
+      "run-d812f4b77387",
+      "run-e0e38b2af143"
+    ]
+  },
+  "default_runs": [
+    {
+      "command": [
+        "make",
+        "reproduce"
+      ],
+      "exit_code": 0,
+      "generated_bytes": 1951031,
+      "log": "a-default.log",
+      "observed_wall_seconds": 3.3175,
+      "run": "a/.work/evaluation/run-d812f4b77387",
+      "sampled_peak_process_tree_rss_bytes": 137281536
+    },
+    {
+      "command": [
+        "make",
+        "reproduce"
+      ],
+      "exit_code": 0,
+      "generated_bytes": 1951030,
+      "log": "b-default.log",
+      "observed_wall_seconds": 3.8405,
+      "run": "b/.work/evaluation/run-e0e38b2af143",
+      "sampled_peak_process_tree_rss_bytes": 136757248
+    }
+  ],
+  "larger_run": {
+    "command": [
+      "make",
+      "reproduce",
+      "ROWS=100000",
+      "WORK=.work/large"
+    ],
+    "exit_code": 0,
+    "generated_bytes": 6189519,
+    "log": "large.log",
+    "observed_wall_seconds": 5.5331,
+    "run": "a/.work/large/evaluation/run-afc5d4f0fdef",
+    "sampled_peak_process_tree_rss_bytes": 169377792
+  },
+  "rss_sample_wait_seconds": 0.05,
+  "setups": [
+    {
+      "command": [
+        "make",
+        "setup",
+        "PYTHON=python3.11",
+        "PIP_ARGS=--no-index --find-links <project>/.wheelhouse"
+      ],
+      "exit_code": 0,
+      "log": "a-setup.log"
+    },
+    {
+      "command": [
+        "make",
+        "setup",
+        "PYTHON=python3.11",
+        "PIP_ARGS=--no-index --find-links <project>/.wheelhouse"
+      ],
+      "exit_code": 0,
+      "log": "b-setup.log"
+    }
+  ],
+  "test_summary": "20 passed in 2.09s"
+}

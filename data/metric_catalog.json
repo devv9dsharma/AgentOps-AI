@@ -1,0 +1,11 @@
+{
+  "version": "sales-v1",
+  "time_window": {"start": "2025-01-01", "end_exclusive": "2026-01-01"},
+  "dimensions": {"region": ["north", "south", "west"], "channel": ["web", "store", "partner"], "month": []},
+  "filters": ["region", "channel", "month"],
+  "metrics": {
+    "revenue": {"label": "Revenue", "unit": "USD", "dimensions": ["region", "channel", "month"], "rule": "Sum amount_cents over selected completed orders. Empty sums are zero."},
+    "orders": {"label": "Orders", "unit": "orders", "dimensions": ["region", "channel", "month"], "rule": "Count selected rows. Each row is one distinct completed order."},
+    "aov": {"label": "Average order value", "unit": "USD", "dimensions": ["region", "channel", "month"], "rule": "Divide total cents by order count and round half up to the nearest cent. Undefined for an empty selection."}
+  }
+}

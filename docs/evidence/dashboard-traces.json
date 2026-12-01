@@ -1,0 +1,247 @@
+{
+  "browser": "Google Chrome 158.0.8127.37",
+  "cases": {
+    "clarify": {
+      "correlation_id": "9a0065b9-4462-4018-b533-1d12788dece8",
+      "events": [
+        {
+          "attempt": 0,
+          "detail": {
+            "catalog_version": "sales-v1",
+            "fixture_id": "sha256:b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+            "input_sha256": {
+              "catalog.json": "926bc06b53f72b297c6d8f54fee15ca2b73595fed6fbf13bdc2b335526d06386",
+              "sales.csv": "b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+              "sales.duckdb": "48db527126c3e9323cd7e867ccd017a1d9297f46c3ff577d03032b2466d312d8"
+            },
+            "max_attempts": 2,
+            "question": "How did we do in March 2025?",
+            "question_length": 28,
+            "timeout_seconds": 3.0
+          },
+          "phase": "request",
+          "sequence": 1,
+          "timestamp": "2026-11-30T18:45:47.756+00:00"
+        },
+        {
+          "attempt": 0,
+          "detail": {
+            "message": "Which metric do you mean? Choose revenue, orders, or average order value.",
+            "plan": null,
+            "reason": "ambiguous_metric",
+            "status": "clarification"
+          },
+          "phase": "planner",
+          "sequence": 2,
+          "timestamp": "2026-11-30T18:45:47.756+00:00"
+        },
+        {
+          "attempt": 0,
+          "detail": {
+            "attempts": 0,
+            "correlation_id": "9a0065b9-4462-4018-b533-1d12788dece8",
+            "message": "Which metric do you mean? Choose revenue, orders, or average order value.",
+            "plan": null,
+            "reason": "ambiguous_metric",
+            "status": "clarification",
+            "unit": null,
+            "values": []
+          },
+          "phase": "terminal",
+          "sequence": 3,
+          "timestamp": "2026-11-30T18:45:47.757+00:00"
+        }
+      ],
+      "screenshot": "dashboard-clarification.png",
+      "screenshot_sha256": "f3f4573329490226a1a8fd4815696fafeef438cabdc852258c9c75e404a12dba",
+      "viewport_pixels": [
+        1440,
+        900
+      ]
+    },
+    "kpi": {
+      "correlation_id": "695bd40a-35fb-4f3a-9d25-058f3fd20975",
+      "events": [
+        {
+          "attempt": 0,
+          "detail": {
+            "catalog_version": "sales-v1",
+            "fixture_id": "sha256:b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+            "input_sha256": {
+              "catalog.json": "926bc06b53f72b297c6d8f54fee15ca2b73595fed6fbf13bdc2b335526d06386",
+              "sales.csv": "b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+              "sales.duckdb": "48db527126c3e9323cd7e867ccd017a1d9297f46c3ff577d03032b2466d312d8"
+            },
+            "max_attempts": 2,
+            "question": "What was revenue by channel in March 2025?",
+            "question_length": 42,
+            "timeout_seconds": 3.0
+          },
+          "phase": "request",
+          "sequence": 1,
+          "timestamp": "2026-11-30T18:45:47.124+00:00"
+        },
+        {
+          "attempt": 0,
+          "detail": {
+            "message": "Question mapped to the sales catalog.",
+            "plan": {
+              "group_by": "channel",
+              "metric": "revenue",
+              "scope": {
+                "channel": null,
+                "month": "2025-03",
+                "region": null
+              }
+            },
+            "reason": "supported_intent",
+            "status": null
+          },
+          "phase": "planner",
+          "sequence": 2,
+          "timestamp": "2026-11-30T18:45:47.128+00:00"
+        },
+        {
+          "attempt": 1,
+          "detail": {
+            "parameters": [
+              "2025-03"
+            ],
+            "sql": "SELECT channel AS bucket, COALESCE(SUM(amount_cents), 0), COUNT(*) FROM sales WHERE month = ? GROUP BY 1 ORDER BY 1",
+            "template_id": "channel/month"
+          },
+          "phase": "query_call",
+          "sequence": 3,
+          "timestamp": "2026-11-30T18:45:47.133+00:00"
+        },
+        {
+          "attempt": 1,
+          "detail": {
+            "aggregates": [
+              {
+                "bucket": "partner",
+                "cents": 6026766,
+                "orders": 421
+              },
+              {
+                "bucket": "store",
+                "cents": 10517000,
+                "orders": 781
+              },
+              {
+                "bucket": "web",
+                "cents": 10190887,
+                "orders": 796
+              }
+            ]
+          },
+          "phase": "query_result",
+          "sequence": 4,
+          "timestamp": "2026-11-30T18:45:47.276+00:00"
+        },
+        {
+          "attempt": 1,
+          "detail": {
+            "plan": {
+              "group_by": "channel",
+              "metric": "revenue",
+              "scope": {
+                "channel": null,
+                "month": "2025-03",
+                "region": null
+              }
+            },
+            "reference": "Python CSV scan"
+          },
+          "phase": "verifier_call",
+          "sequence": 5,
+          "timestamp": "2026-11-30T18:45:47.277+00:00"
+        },
+        {
+          "attempt": 1,
+          "detail": {
+            "bucket_count": 3,
+            "matches": true,
+            "order_count": 1998,
+            "reason": "agreed",
+            "reference_sha256": "032e49b4f698ce8a16b877f26190709428d135e5e457d2af81bae4eb3578fddf"
+          },
+          "phase": "verifier_result",
+          "sequence": 6,
+          "timestamp": "2026-11-30T18:45:47.298+00:00"
+        },
+        {
+          "attempt": 1,
+          "detail": {
+            "attempts": 1,
+            "correlation_id": "695bd40a-35fb-4f3a-9d25-058f3fd20975",
+            "message": "Verified against the source facts.",
+            "plan": {
+              "group_by": "channel",
+              "metric": "revenue",
+              "scope": {
+                "channel": null,
+                "month": "2025-03",
+                "region": null
+              }
+            },
+            "reason": "verified",
+            "status": "answered",
+            "unit": "USD",
+            "values": [
+              {
+                "bucket": "partner",
+                "orders": 421,
+                "value": "60267.66"
+              },
+              {
+                "bucket": "store",
+                "orders": 781,
+                "value": "105170.00"
+              },
+              {
+                "bucket": "web",
+                "orders": 796,
+                "value": "101908.87"
+              }
+            ]
+          },
+          "phase": "terminal",
+          "sequence": 7,
+          "timestamp": "2026-11-30T18:45:47.298+00:00"
+        }
+      ],
+      "screenshot": "dashboard-kpi.png",
+      "screenshot_sha256": "0601a3be1c185bb504cbfbd6018e02a17550e7f14176beb20ce7a1a50031172f",
+      "viewport_pixels": [
+        1440,
+        1100
+      ]
+    }
+  },
+  "dashboard_source_files_sha256": {
+    "agentops/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "agentops/__main__.py": "162d3a9a5a6462117c16345c1b59bf9c879dc6d9692c4c00a108e9139d6ac034",
+    "agentops/audit.py": "c170d8bc0a51a2437fb826b900f2d18ab4d4ff9ef3254cdf035e09ec0fd86132",
+    "agentops/contracts.py": "c3716510e30a662a93bd975e1b885c42377c3b0889e64b4ade01f4f43ae7d140",
+    "agentops/fixture.py": "9a64b5e2b43ef0c6f7ed0d2d6197338934fb339d51b971722d3d1fe84da8dbbb",
+    "agentops/oracle.py": "e688b29c07b6bd255e937e0d784cd499d4161e15804837fa797d80f3aaf4698a",
+    "agentops/orchestrator.py": "34ca0b717529a11ef11a4aecb42183fced8ac22b35560bc97460797a01ada0d6",
+    "agentops/planner.py": "fa89e49be2d1fec6ae0ff6258f24bff006af1aec673e404a10c7815c4a80c5c7",
+    "agentops/query.py": "0d70f192a86cccae7292aef572450a9f564a8ee00b12012bc9ae2a3dbb5744da",
+    "agentops/server.py": "8767a74d0d80994aeacc094c75366fae51d4cf74d790b3238b4a5de9fe1a8878",
+    "agentops/verifier.py": "41e34f0ec36fcc008ff7ca6077b42b26d29627e4d6d0e7790c1ae38c44702299",
+    "agentops/web/dashboard.css": "2a6260f926ec23a5f7f2ea853f7b50a2cba5f03b4a0b344582f624df6263fedb",
+    "agentops/web/dashboard.js": "33633483108304f59287ca527c821745ebea823beba394e05936bd4a1fd9c87e",
+    "agentops/web/index.html": "e5d999b99bc0d91b4d8807fe929d84b8124f287e9550a354598260d3d8ea26b0"
+  },
+  "mobile_check": {
+    "event_count": 7,
+    "status": "undefined",
+    "viewport_pixels": [
+      500,
+      1250
+    ]
+  },
+  "source_sha256": "353628ac66837031e944d597d81406c0bc19d072040bcd952fbec84c1486ed68"
+}

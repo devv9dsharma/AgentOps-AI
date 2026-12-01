@@ -1,0 +1,21 @@
+.venv/
+.wheelhouse/
+.work/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.duckdb
+*.duckdb.wal
+*.sqlite3
+*.sqlite3-*
+
+# Local planning and portfolio notes
+/AGENTS.md
+/SPEC.md
+/IMPLEMENT.md
+/ACCEPTANCE.md
+/CHECKPOINT.md
+/docs/interview.md
+/docs/resume.md

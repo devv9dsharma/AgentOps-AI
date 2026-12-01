@@ -1,0 +1,141 @@
+{
+  "argv": [
+    "<checkout>/agentops/__main__.py",
+    "evaluate",
+    "--fixture",
+    ".work/default",
+    "--output",
+    ".work/evaluation"
+  ],
+  "artifacts": {
+    "audit.sqlite3": {
+      "bytes": 106496,
+      "sha256": "c33d8d46c1a4ab1cc59287324b949634cbf8f8862f6827e9e5b569bb07957d27"
+    },
+    "results.json": {
+      "bytes": 38495,
+      "sha256": "86d9b742a42eb750ff6edde1995feaa7b5f3b195d4a0777468de707be76f0dfe"
+    },
+    "timings.json": {
+      "bytes": 5640,
+      "sha256": "a38ac3ad4d68236f5fcc4820834dc18ef93e1660e0ef70e4eceb5ff56c8f356e"
+    }
+  },
+  "configuration": {
+    "duckdb_memory_limit": "128MB",
+    "duckdb_threads": 1,
+    "max_attempts": 2,
+    "query_workers": 1,
+    "timeout_seconds": 3.0
+  },
+  "dependencies": {
+    "Pygments": "2.21.0",
+    "annotated-types": "0.8.0",
+    "duckdb": "1.4.5",
+    "iniconfig": "2.3.1",
+    "packaging": "26.4",
+    "pluggy": "1.7.0",
+    "pydantic": "2.12.5",
+    "pydantic-core": "2.41.5",
+    "pytest": "8.4.2",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+  },
+  "inputs": {
+    "evaluation_cases_sha256": "e5bf08c131be002fab108fe4db597e4544ad216e42a722dd309fe3369023c38e",
+    "fixture": {
+      "catalog_version": "sales-v1",
+      "config": {
+        "row_count": 24000,
+        "schema_version": 1,
+        "seed": 1729,
+        "tiny": false
+      },
+      "fixture_id": "sha256:b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+      "provenance": "Synthetic completed orders generated locally. No external data or personal information.",
+      "schema": {
+        "amount_cents": "BIGINT",
+        "channel": "VARCHAR",
+        "month": "VARCHAR",
+        "order_date": "DATE",
+        "order_id": "BIGINT",
+        "region": "VARCHAR"
+      },
+      "sha256": {
+        "catalog.json": "926bc06b53f72b297c6d8f54fee15ca2b73595fed6fbf13bdc2b335526d06386",
+        "sales.csv": "b84f5290edddf02367175147dc78d9709c932fb4a3eb6243c824e14784b8ae3c",
+        "sales.duckdb": "48db527126c3e9323cd7e867ccd017a1d9297f46c3ff577d03032b2466d312d8"
+      },
+      "time_window": {
+        "end_exclusive": "2026-01-01",
+        "start": "2025-01-01"
+      }
+    }
+  },
+  "machine": "arm64",
+  "macos": "26.4.1",
+  "manifest_version": 1,
+  "performance": {
+    "cpu_seconds_self_plus_children": 3.0694,
+    "evaluation_wall_seconds": 3.0272,
+    "fixture_bytes": 1796568,
+    "latency_all_ms": {
+      "max": 125.662,
+      "n": 40,
+      "p50": 113.234,
+      "p95": 122.544
+    },
+    "latency_query_attempted_ms": {
+      "max": 125.662,
+      "n": 24,
+      "p50": 117.343,
+      "p95": 125.251
+    },
+    "peak_rss_reaped_children": 56082432,
+    "peak_rss_self": 63995904,
+    "rss_unit": "bytes"
+  },
+  "python": "3.11.15",
+  "reference": "Authored target plans with standalone Python grouping and Fraction rounding over immutable CSV",
+  "run_id": "run-d812f4b77387",
+  "source_sha256": "13da3a66f5024c7561c14b2167ed4497aaeaca5189babc2175ecf8f583ab7260",
+  "started_utc": "2026-12-01T12:25:56.381235+00:00",
+  "summary": {
+    "appropriate_clarification": {
+      "fraction": 1.0,
+      "passed": 6,
+      "total": 6
+    },
+    "appropriate_refused": {
+      "fraction": 1.0,
+      "passed": 8,
+      "total": 8
+    },
+    "cases": 40,
+    "failure_ids": [
+      "S25",
+      "S26"
+    ],
+    "numeric_correctness": {
+      "fraction": 1.0,
+      "passed": 22,
+      "total": 22
+    },
+    "observed_status_counts": {
+      "answered": 23,
+      "clarification": 6,
+      "refused": 10,
+      "undefined": 1
+    },
+    "supported_end_to_end": {
+      "fraction": 0.923077,
+      "passed": 24,
+      "total": 26
+    },
+    "supported_intent_coverage": {
+      "fraction": 0.923077,
+      "passed": 24,
+      "total": 26
+    }
+  }
+}

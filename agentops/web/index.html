@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentOps AI | Metric workbench</title>
+<link rel="stylesheet" href="/dashboard.css">
+<script defer src="/dashboard.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="frame mast-inner">
+    <a class="brand" href="/" aria-label="AgentOps AI home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> AgentOps <b>AI</b></a>
+    <div class="mast-meta"><span class="local-dot" aria-hidden="true"></span> Local workspace</div>
+  </div>
+</header>
+<main class="frame">
+  <div class="heading">
+    <div>
+      <h1>Metric workbench</h1>
+      <p>Query synthetic sales and inspect the evidence behind each answer.</p>
+    </div>
+    <div class="dataset" aria-label="Loaded dataset"><strong id="dataset-rows">Sales fixture</strong><span id="dataset-catalog">Loading catalog…</span></div>
+  </div>
+
+  <form id="ask-form" class="ask-panel">
+    <label for="question">Ask a sales question</label>
+    <div class="ask-row">
+      <input id="question" name="question" maxlength="300" required placeholder="What was revenue by channel in March 2025?" autocomplete="off">
+      <button id="submit" class="primary">Run question</button>
+    </div>
+    <div class="examples" aria-label="Example questions">
+      <span>Try a question</span>
+      <button type="button" data-example="kpi">Revenue by channel</button>
+      <button type="button" data-example="clarify">Ambiguous request</button>
+      <button type="button" data-example="undefined">Zero-order example</button>
+    </div>
+  </form>
+
+  <div class="grid">
+    <section class="panel" aria-labelledby="answer-title">
+      <header class="panel-head">
+        <h2 id="answer-title">Answer</h2>
+        <span id="answer-status" class="status">Ready</span>
+      </header>
+      <div id="result" class="panel-body" aria-live="polite">
+        <p class="empty">Run a question to see the metric result and the filters applied.</p>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="trace-title">
+      <header class="panel-head">
+        <h2 id="trace-title">Execution trace</h2>
+        <span id="event-count" class="event-count"></span>
+      </header>
+      <div id="trace" class="panel-body">
+        <p class="empty">Tool calls and verification evidence appear here.</p>
+      </div>
+    </section>
+  </div>
+  <details class="catalog">
+    <summary>Metric definitions and supported filters</summary>
+    <div id="catalog" class="catalog-content"></div>
+  </details>
+  <footer>AgentOps AI <span>·</span> Synthetic sales <span>·</span> All figures in USD where applicable</footer>
+</main>
+</body>
+</html>

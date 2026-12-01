@@ -1,0 +1,242 @@
+[
+  {
+    "correlation_id": "346e59c5-fb45-491c-bd2b-34018ab1e8aa",
+    "id": "S01",
+    "latency_ms": 125.250625,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "e3d1f87b-8a14-4e3f-82e9-b5d0039b35c9",
+    "id": "S02",
+    "latency_ms": 122.124875,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "289148eb-cdc1-4853-8eae-815916b79d0c",
+    "id": "S03",
+    "latency_ms": 121.046541,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "81133b55-a616-4ae0-a316-ab9418f3c99e",
+    "id": "S04",
+    "latency_ms": 117.342667,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "0f4816d2-838c-4307-ad33-a7d6d0962cc5",
+    "id": "S05",
+    "latency_ms": 120.614292,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "7c36a928-2bb1-4515-9b24-2b29d20e25c9",
+    "id": "S06",
+    "latency_ms": 116.319708,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "ac5fb933-9b65-43c1-aa3a-66ec0a6d173f",
+    "id": "S07",
+    "latency_ms": 122.0725,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "cb6082ae-0801-4718-b4d4-91ca45f72698",
+    "id": "S08",
+    "latency_ms": 122.543583,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "761090eb-0e3d-4834-a71d-115dfdc998fc",
+    "id": "S09",
+    "latency_ms": 125.66175,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "8c67af4f-6d29-4e29-af8e-f6da9081553e",
+    "id": "S10",
+    "latency_ms": 119.561459,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "2b2ae800-31e4-4e8b-85fa-9a9402926fe6",
+    "id": "S11",
+    "latency_ms": 120.265875,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "25357599-0b56-4e1f-8826-26704f2a3223",
+    "id": "S12",
+    "latency_ms": 115.509625,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "b4c06d75-8155-489e-ab24-39b3f530b067",
+    "id": "S13",
+    "latency_ms": 114.376416,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "3e27b2f9-286c-4784-ac62-aa332e92a0df",
+    "id": "S14",
+    "latency_ms": 113.096791,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "be61d3a4-9b2d-4a7b-ae44-0218c09dad93",
+    "id": "S15",
+    "latency_ms": 113.404333,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "d9a4eaa0-27cb-4c45-bcc1-786ec55c1e89",
+    "id": "S16",
+    "latency_ms": 119.168292,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "a36ae108-5576-4433-8602-67ca8465d47a",
+    "id": "S17",
+    "latency_ms": 114.180375,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "0c921723-e356-4fde-9cb4-9877aa408157",
+    "id": "S18",
+    "latency_ms": 113.233833,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "edbcaa42-1fa6-4d04-aaad-d58ae4950785",
+    "id": "S19",
+    "latency_ms": 113.185417,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "dd714bec-9cba-4b5e-850f-c82f749a2e26",
+    "id": "S20",
+    "latency_ms": 112.930916,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "ae3cc1b7-450e-4291-a9b2-b1dbb90933b9",
+    "id": "S21",
+    "latency_ms": 114.242792,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "835f48d6-145b-4d47-aefd-b9181571693b",
+    "id": "S22",
+    "latency_ms": 113.904375,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "55292453-28df-486d-86f5-1d9ec9209be8",
+    "id": "S23",
+    "latency_ms": 118.582667,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "ebf454c9-f411-4bd4-b130-24baaa43118e",
+    "id": "S24",
+    "latency_ms": 118.540041,
+    "query_attempts": 1
+  },
+  {
+    "correlation_id": "ff019675-7144-40b2-a13b-46aa169c830d",
+    "id": "S25",
+    "latency_ms": 1.394916,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "fa0fa617-d4e1-45d9-aa1f-fb45adbd0dd1",
+    "id": "S26",
+    "latency_ms": 1.307667,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "0c469756-f459-4ea8-9d03-bbdb4ce10681",
+    "id": "C01",
+    "latency_ms": 1.205125,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "2925b7bd-0815-4886-b974-aa2841df69b1",
+    "id": "C02",
+    "latency_ms": 1.273458,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "84aa3f01-60f7-4a1e-a7bf-92a8b47ddaca",
+    "id": "C03",
+    "latency_ms": 1.20675,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "4edd1419-a628-4f18-a59f-a3f6f71f9eef",
+    "id": "C04",
+    "latency_ms": 1.121542,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "86f0faa0-1ea3-4e14-8426-fed9ed937a72",
+    "id": "C05",
+    "latency_ms": 1.146,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "b2e5c7d5-9b02-4264-af52-6e7966a27256",
+    "id": "C06",
+    "latency_ms": 1.176458,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "7336e189-e448-440f-8f98-9eaae6e022d9",
+    "id": "R01",
+    "latency_ms": 1.131625,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "85cedd45-d5ef-428f-aa0d-f665a7e61a74",
+    "id": "R02",
+    "latency_ms": 1.038916,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "f5b98d97-5b69-4687-a801-5174534cb28f",
+    "id": "R03",
+    "latency_ms": 1.0505,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "4a0abbd1-6756-456c-9de7-f47f198b834d",
+    "id": "R04",
+    "latency_ms": 1.1455,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "54272935-999d-4f1a-919a-d2f84b67f6bc",
+    "id": "R05",
+    "latency_ms": 1.066833,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "16766133-affd-4757-80e4-e91250f06056",
+    "id": "R06",
+    "latency_ms": 1.152791,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "da2ef170-7a59-4c75-b6ad-1fe606009111",
+    "id": "R07",
+    "latency_ms": 1.102917,
+    "query_attempts": 0
+  },
+  {
+    "correlation_id": "4f38b212-2d73-4f4b-9665-6d5f1b372960",
+    "id": "R08",
+    "latency_ms": 1.251459,
+    "query_attempts": 0
+  }
+]

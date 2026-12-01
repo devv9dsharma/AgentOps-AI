@@ -1,0 +1,1720 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": "2025-02",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 7749,
+            "value": "1030915.10"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": "2025-02",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 7749,
+            "value": "1030915.10"
+          }
+        ]
+      },
+      "id": "S01",
+      "question": "Display total revenue during February 2025."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": "west"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 10900,
+            "value": "1462859.94"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": "west"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 10900,
+            "value": "1462859.94"
+          }
+        ]
+      },
+      "id": "S02",
+      "question": "Gross sales for the west region via store"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "month",
+          "metric": "revenue",
+          "scope": {
+            "channel": "web",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-01",
+            "orders": 3285,
+            "value": "414229.48"
+          },
+          {
+            "bucket": "2025-02",
+            "orders": 3048,
+            "value": "390586.79"
+          },
+          {
+            "bucket": "2025-03",
+            "orders": 3422,
+            "value": "440793.19"
+          },
+          {
+            "bucket": "2025-04",
+            "orders": 3133,
+            "value": "403702.81"
+          },
+          {
+            "bucket": "2025-05",
+            "orders": 3228,
+            "value": "406465.74"
+          },
+          {
+            "bucket": "2025-06",
+            "orders": 3175,
+            "value": "407813.11"
+          },
+          {
+            "bucket": "2025-07",
+            "orders": 3291,
+            "value": "420161.95"
+          },
+          {
+            "bucket": "2025-08",
+            "orders": 3419,
+            "value": "438941.75"
+          },
+          {
+            "bucket": "2025-09",
+            "orders": 3131,
+            "value": "400967.62"
+          },
+          {
+            "bucket": "2025-10",
+            "orders": 3257,
+            "value": "410011.96"
+          },
+          {
+            "bucket": "2025-11",
+            "orders": 3211,
+            "value": "409332.25"
+          },
+          {
+            "bucket": "2025-12",
+            "orders": 3218,
+            "value": "407787.06"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "month",
+          "metric": "revenue",
+          "scope": {
+            "channel": "web",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-01",
+            "orders": 3285,
+            "value": "414229.48"
+          },
+          {
+            "bucket": "2025-02",
+            "orders": 3048,
+            "value": "390586.79"
+          },
+          {
+            "bucket": "2025-03",
+            "orders": 3422,
+            "value": "440793.19"
+          },
+          {
+            "bucket": "2025-04",
+            "orders": 3133,
+            "value": "403702.81"
+          },
+          {
+            "bucket": "2025-05",
+            "orders": 3228,
+            "value": "406465.74"
+          },
+          {
+            "bucket": "2025-06",
+            "orders": 3175,
+            "value": "407813.11"
+          },
+          {
+            "bucket": "2025-07",
+            "orders": 3291,
+            "value": "420161.95"
+          },
+          {
+            "bucket": "2025-08",
+            "orders": 3419,
+            "value": "438941.75"
+          },
+          {
+            "bucket": "2025-09",
+            "orders": 3131,
+            "value": "400967.62"
+          },
+          {
+            "bucket": "2025-10",
+            "orders": 3257,
+            "value": "410011.96"
+          },
+          {
+            "bucket": "2025-11",
+            "orders": 3211,
+            "value": "409332.25"
+          },
+          {
+            "bucket": "2025-12",
+            "orders": 3218,
+            "value": "407787.06"
+          }
+        ]
+      },
+      "id": "S03",
+      "question": "Please give me the sales dollars by month through web."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "region",
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 11149,
+            "value": "1582466.87"
+          },
+          {
+            "bucket": "west",
+            "orders": 11247,
+            "value": "1598062.83"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "region",
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 11149,
+            "value": "1582466.87"
+          },
+          {
+            "bucket": "west",
+            "orders": 11247,
+            "value": "1598062.83"
+          }
+        ]
+      },
+      "id": "S04",
+      "question": "What is order revenue from partner by region in 2025?"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": "2025-12",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 930,
+            "value": "130800.23"
+          },
+          {
+            "bucket": "store",
+            "orders": 953,
+            "value": "124266.90"
+          },
+          {
+            "bucket": "web",
+            "orders": 893,
+            "value": "114688.18"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": "2025-12",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 930,
+            "value": "130800.23"
+          },
+          {
+            "bucket": "store",
+            "orders": 953,
+            "value": "124266.90"
+          },
+          {
+            "bucket": "web",
+            "orders": 893,
+            "value": "114688.18"
+          }
+        ]
+      },
+      "id": "S05",
+      "question": "Sales revenue for 2025-12 by channel in north"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": "2025-07",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 3291,
+            "value": "3291"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": "2025-07",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 3291,
+            "value": "3291"
+          }
+        ]
+      },
+      "id": "S06",
+      "question": "Tell me the number of orders in July 2025 through web"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "month",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-01",
+            "orders": 2866,
+            "value": "2866"
+          },
+          {
+            "bucket": "2025-02",
+            "orders": 2573,
+            "value": "2573"
+          },
+          {
+            "bucket": "2025-03",
+            "orders": 2984,
+            "value": "2984"
+          },
+          {
+            "bucket": "2025-04",
+            "orders": 2695,
+            "value": "2695"
+          },
+          {
+            "bucket": "2025-05",
+            "orders": 2831,
+            "value": "2831"
+          },
+          {
+            "bucket": "2025-06",
+            "orders": 2746,
+            "value": "2746"
+          },
+          {
+            "bucket": "2025-07",
+            "orders": 2750,
+            "value": "2750"
+          },
+          {
+            "bucket": "2025-08",
+            "orders": 2848,
+            "value": "2848"
+          },
+          {
+            "bucket": "2025-09",
+            "orders": 2672,
+            "value": "2672"
+          },
+          {
+            "bucket": "2025-10",
+            "orders": 2804,
+            "value": "2804"
+          },
+          {
+            "bucket": "2025-11",
+            "orders": 2768,
+            "value": "2768"
+          },
+          {
+            "bucket": "2025-12",
+            "orders": 2849,
+            "value": "2849"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "month",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-01",
+            "orders": 2866,
+            "value": "2866"
+          },
+          {
+            "bucket": "2025-02",
+            "orders": 2573,
+            "value": "2573"
+          },
+          {
+            "bucket": "2025-03",
+            "orders": 2984,
+            "value": "2984"
+          },
+          {
+            "bucket": "2025-04",
+            "orders": 2695,
+            "value": "2695"
+          },
+          {
+            "bucket": "2025-05",
+            "orders": 2831,
+            "value": "2831"
+          },
+          {
+            "bucket": "2025-06",
+            "orders": 2746,
+            "value": "2746"
+          },
+          {
+            "bucket": "2025-07",
+            "orders": 2750,
+            "value": "2750"
+          },
+          {
+            "bucket": "2025-08",
+            "orders": 2848,
+            "value": "2848"
+          },
+          {
+            "bucket": "2025-09",
+            "orders": 2672,
+            "value": "2672"
+          },
+          {
+            "bucket": "2025-10",
+            "orders": 2804,
+            "value": "2804"
+          },
+          {
+            "bucket": "2025-11",
+            "orders": 2768,
+            "value": "2768"
+          },
+          {
+            "bucket": "2025-12",
+            "orders": 2849,
+            "value": "2849"
+          }
+        ]
+      },
+      "id": "S07",
+      "question": "Order volume for south by month"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": "2025-05",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1940,
+            "value": "1940"
+          },
+          {
+            "bucket": "store",
+            "orders": 3350,
+            "value": "3350"
+          },
+          {
+            "bucket": "web",
+            "orders": 3228,
+            "value": "3228"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": "2025-05",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1940,
+            "value": "1940"
+          },
+          {
+            "bucket": "store",
+            "orders": 3350,
+            "value": "3350"
+          },
+          {
+            "bucket": "web",
+            "orders": 3228,
+            "value": "3228"
+          }
+        ]
+      },
+      "id": "S08",
+      "question": "Report the completed orders by channel in 2025-05."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "region",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": "west"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "west",
+            "orders": 33273,
+            "value": "33273"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "region",
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": "west"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "west",
+            "orders": 33273,
+            "value": "33273"
+          }
+        ]
+      },
+      "id": "S09",
+      "question": "Display order count in the west region by region."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 38818,
+            "value": "38818"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 38818,
+            "value": "38818"
+          }
+        ]
+      },
+      "id": "S10",
+      "question": "Orders from web for 2025"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "region",
+          "metric": "aov",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 11120,
+            "value": "134.41"
+          },
+          {
+            "bucket": "south",
+            "orders": 16766,
+            "value": "134.67"
+          },
+          {
+            "bucket": "west",
+            "orders": 10900,
+            "value": "134.21"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "region",
+          "metric": "aov",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 11120,
+            "value": "134.41"
+          },
+          {
+            "bucket": "south",
+            "orders": 16766,
+            "value": "134.67"
+          },
+          {
+            "bucket": "west",
+            "orders": 10900,
+            "value": "134.21"
+          }
+        ]
+      },
+      "id": "S11",
+      "question": "List mean order value by region through store."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "month",
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": "2025-09",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-09",
+            "orders": 8114,
+            "value": "133.49"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "month",
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": "2025-09",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "2025-09",
+            "orders": 8114,
+            "value": "133.49"
+          }
+        ]
+      },
+      "id": "S12",
+      "question": "Please show me the avg order value in September 2025 by month"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 16766,
+            "value": "134.67"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": "store",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 16766,
+            "value": "134.67"
+          }
+        ]
+      },
+      "id": "S13",
+      "question": "Calculate average spend per order in south from store"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "aov",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-02",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1670,
+            "value": "142.01"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "aov",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-02",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1670,
+            "value": "142.01"
+          }
+        ]
+      },
+      "id": "S14",
+      "question": "Report aov for 2025-02 via partner by channel"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": "2025-12",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 2776,
+            "value": "133.20"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": "2025-12",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 2776,
+            "value": "133.20"
+          }
+        ]
+      },
+      "id": "S15",
+      "question": "Give me aov for the north region during December 2025."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "region",
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 33341,
+            "value": "4487814.40"
+          },
+          {
+            "bucket": "south",
+            "orders": 33386,
+            "value": "4379400.00"
+          },
+          {
+            "bucket": "west",
+            "orders": 33273,
+            "value": "4479433.09"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "region",
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "north",
+            "orders": 33341,
+            "value": "4487814.40"
+          },
+          {
+            "bucket": "south",
+            "orders": 33386,
+            "value": "4379400.00"
+          },
+          {
+            "bucket": "west",
+            "orders": 33273,
+            "value": "4479433.09"
+          }
+        ]
+      },
+      "id": "S16",
+      "question": "TOTAL   REVENUE   BY   REGION"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": "0"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": "0"
+          }
+        ]
+      },
+      "id": "S17",
+      "question": "Order count in the south region for partner channel"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-06",
+            "region": "south"
+          }
+        },
+        "reason": "zero_orders",
+        "status": "undefined",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": null
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-06",
+            "region": "south"
+          }
+        },
+        "reason": "zero_orders",
+        "status": "undefined",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": null
+          }
+        ]
+      },
+      "id": "S18",
+      "question": "Average order value for south from partner in June 2025"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "month",
+          "metric": "orders",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "month",
+          "metric": "orders",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": []
+      },
+      "id": "S19",
+      "question": "Orders by month via partner for south"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": "0.00"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": null,
+            "region": "south"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 0,
+            "value": "0.00"
+          }
+        ]
+      },
+      "id": "S20",
+      "question": "Gross sales for south via partner"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": "2025-01",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 920,
+            "value": "920"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": "web",
+            "month": "2025-01",
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 920,
+            "value": "920"
+          }
+        ]
+      },
+      "id": "S21",
+      "question": "What was the order volume for 2025-01 in north through web?"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-11",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1925,
+            "value": "275999.86"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": "channel",
+          "metric": "revenue",
+          "scope": {
+            "channel": "partner",
+            "month": "2025-11",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": "partner",
+            "orders": 1925,
+            "value": "275999.86"
+          }
+        ]
+      },
+      "id": "S22",
+      "question": "Sales dollars for partner channel by channel in November 2025."
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 100000,
+            "value": "100000"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 100000,
+            "value": "100000"
+          }
+        ]
+      },
+      "id": "S23",
+      "question": "Display the completed orders!"
+    },
+    {
+      "actual": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 100000,
+            "value": "133.47"
+          }
+        ]
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "aov",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 100000,
+            "value": "133.47"
+          }
+        ]
+      },
+      "id": "S24",
+      "question": "Calculate the mean order value."
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": false,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "revenue",
+          "scope": {
+            "channel": null,
+            "month": "2025-03",
+            "region": null
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 8639,
+            "value": "1152033.89"
+          }
+        ]
+      },
+      "id": "S25",
+      "question": "How much revenue did we earn in March 2025?"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": false,
+      "expected": {
+        "plan": {
+          "group_by": null,
+          "metric": "orders",
+          "scope": {
+            "channel": null,
+            "month": null,
+            "region": "north"
+          }
+        },
+        "reason": "verified",
+        "status": "answered",
+        "values": [
+          {
+            "bucket": null,
+            "orders": 33341,
+            "value": "33341"
+          }
+        ]
+      },
+      "id": "S26",
+      "question": "For the North region, what's the order count?"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C01",
+      "question": "Show me sales for the web channel."
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C02",
+      "question": "Performance by month"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "ambiguous_metric",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C03",
+      "question": "How did we do during December 2025?"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C04",
+      "question": "Orders via web through store"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C05",
+      "question": "Revenue in March 2025 in April 2025"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "multiple_scopes",
+        "status": "clarification",
+        "values": []
+      },
+      "id": "C06",
+      "question": "AOV by month by region"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R01",
+      "question": "Profit by channel"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "invalid_dimension",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "invalid_dimension",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R02",
+      "question": "Revenue by product"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R03",
+      "question": "Order volume in east"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R04",
+      "question": "List gross sales during 2024"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R05",
+      "question": "Export customer emails"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_intent",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R06",
+      "question": "Forecast gross sales next quarter"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "unsupported_scope",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R07",
+      "question": "Revenue through mobile"
+    },
+    {
+      "actual": {
+        "plan": null,
+        "reason": "invalid_dimension",
+        "status": "refused",
+        "values": []
+      },
+      "exact_match": true,
+      "expected": {
+        "plan": null,
+        "reason": "invalid_dimension",
+        "status": "refused",
+        "values": []
+      },
+      "id": "R08",
+      "question": "Revenue by hour"
+    }
+  ],
+  "summary": {
+    "appropriate_clarification": {
+      "fraction": 1.0,
+      "passed": 6,
+      "total": 6
+    },
+    "appropriate_refused": {
+      "fraction": 1.0,
+      "passed": 8,
+      "total": 8
+    },
+    "cases": 40,
+    "failure_ids": [
+      "S25",
+      "S26"
+    ],
+    "numeric_correctness": {
+      "fraction": 1.0,
+      "passed": 22,
+      "total": 22
+    },
+    "observed_status_counts": {
+      "answered": 23,
+      "clarification": 6,
+      "refused": 10,
+      "undefined": 1
+    },
+    "supported_end_to_end": {
+      "fraction": 0.923077,
+      "passed": 24,
+      "total": 26
+    },
+    "supported_intent_coverage": {
+      "fraction": 0.923077,
+      "passed": 24,
+      "total": 26
+    }
+  }
+}
